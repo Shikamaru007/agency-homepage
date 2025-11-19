@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Wanderly — Travel Agency</title>
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="#">Wanderly</a>
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Toggle navigation"
+        >
+          ☰
+        </button>
+        <nav class="nav" id="main-nav">
+          <ul>
+            <li><a href="#destinations">Destinations</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact" id="open-contact">Contact</a></li>
+            <li>
+              <button
+                id="theme-toggle"
+                class="btn-ghost"
+                aria-label="Toggle dark mode"
+              >
+                🌓
+              </button>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <div class="hero-copy">
+            <h1>Discover your next great escape</h1>
+            <p>
+              Curated trips to breathtaking destinations — handpicked
+              experiences, unbeatable vibes.
+            </p>
+            <div class="hero-ctas">
+              <a href="#destinations" class="btn">Explore Destinations</a>
+              <button id="hero-contact" class="btn btn-secondary">
+                Get a Quote
+              </button>
+            </div>
+          </div>
+          <div class="hero-art">
+            <img
+              src="assets/icons/paris.svg"
+              alt="Paris illustration"
+              class="hero-ill"
+            />
+          </div>
+        </div>
+      </section>
+
+      <section id="destinations" class="container section">
+        <h2 class="section-title">Featured Destinations</h2>
+        <p class="section-sub">
+          Hand-picked escapes with local experiences and smooth planning.
+        </p>
+
+        <div class="cards" id="cards">
+          <article class="card">
+            <img src="assets/icons/paris.svg" alt="Paris" class="card-icon" />
+            <h3>Paris, France</h3>
+            <p class="muted">
+              Romance, art, and cafés — the City of Light awaits.
+            </p>
+            <div class="card-meta">From <strong>$899</strong></div>
+            <div class="card-actions">
+              <button
+                class="btn btn-outline book-btn"
+                data-destination="Paris, France"
+              >
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img
+              src="assets/icons/maldives.svg"
+              alt="Maldives"
+              class="card-icon"
+            />
+            <h3>Maldives</h3>
+            <p class="muted">
+              Overwater bungalows and crystal seas for the perfect unwind.
+            </p>
+            <div class="card-meta">From <strong>$1,399</strong></div>
+            <div class="card-actions">
+              <button
+                class="btn btn-outline book-btn"
+                data-destination="Maldives"
+              >
+                Book Now
+              </button>
+            </div>
+          </article>
+
+          <article class="card">
+            <img src="assets/icons/kyoto.svg" alt="Kyoto" class="card-icon" />
+            <h3>Kyoto, Japan</h3>
+            <p class="muted">
+              Ancient temples, cherry blossoms, and timeless culture.
+            </p>
+            <div class="card-meta">From <strong>$1,099</strong></div>
+            <div class="card-actions">
+              <button
+                class="btn btn-outline book-btn"
+                data-destination="Kyoto, Japan"
+              >
+                Book Now
+              </button>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="about" class="container section about">
+        <h2>About Wanderly</h2>
+        <p class="muted">
+          We're a boutique travel agency focused on meaningful, thoughtfully
+          planned trips. We combine local partners and modern convenience to
+          give you more than a vacation — an experience.
+        </p>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <small>© <span id="year"></span> Wanderly · Crafted with care</small>
+      </div>
+    </footer>
+
+    <!-- Contact Modal -->
+    <div id="contact-modal" class="modal" aria-hidden="true">
+      <div class="modal-panel">
+        <button id="modal-close" class="modal-close" aria-label="Close">
+          ✕
+        </button>
+        <h3>Start your trip</h3>
+        <form id="contact-form">
+          <label
+            >Destination<br /><input
+              type="text"
+              id="dest-input"
+              name="destination"
+              required
+          /></label>
+          <label
+            >Your email<br /><input
+              type="email"
+              id="email-input"
+              name="email"
+              required
+          /></label>
+          <label
+            >Message<br /><textarea
+              id="message-input"
+              name="message"
+              rows="4"
+            ></textarea>
+          </label>
+          <div class="form-actions">
+            <button type="submit" class="btn">Send Request</button>
+            <button type="button" id="modal-cancel" class="btn btn-secondary">
+              Cancel
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
